@@ -1,0 +1,188 @@
+/* =======================================================
+   PALETA E — FUTURISTA NEÓN AZUL
+======================================================= */
+:root {
+    --neon: #00A8FF;
+    --neon-cyan: #00EAF0;
+    --deep-blue: #0A0F1F;
+    --dark-bg: #0D1B2A;
+    --lavender: #8892F6;
+    --alert: #FF2F92;
+    --white: #ffffff;
+}
+
+/* =======================================================
+   FONDO GALAXIA
+======================================================= */
+.gf-body {
+    background: radial-gradient(circle at top, #00111f, #000000 85%);
+    background-size: cover;
+    min-height: 100vh;
+    color: var(--white);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* =======================================================
+   NAVBAR FUTURISTA
+======================================================= */
+.gf-navbar {
+    background: rgba(10, 15, 31, 0.5);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 232, 255, 0.22);
+    box-shadow: 0 0 12px #00A8FF55;
+    animation: slideFade .7s ease-out;
+}
+
+.gf-brand-name {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: var(--neon);
+    text-shadow: 0 0 10px var(--neon);
+}
+
+.gf-navlinks .nav-link {
+    color: var(--white) !important;
+    margin-left: 12px;
+    transition: 0.3s;
+}
+
+.gf-navlinks .nav-link:hover,
+.gf-navlinks .nav-link.active {
+    color: var(--neon-cyan) !important;
+    text-shadow: 0 0 10px var(--neon-cyan);
+}
+
+/* =======================================================
+   TARJETA DEL CONTACTO (GLASSMORPHISM + NEÓN)
+======================================================= */
+.gf-contact-wrap {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.gf-card {
+    background: rgba(255, 255, 255, 0.06);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(0, 232, 255, 0.2);
+    box-shadow: 0 0 20px #00A8FF33;
+    backdrop-filter: blur(14px);
+    animation: slideFade 1s ease-out;
+}
+
+.gf-title {
+    color: var(--neon);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px var(--neon);
+}
+
+/* =======================================================
+   INPUTS FUTURISTAS
+======================================================= */
+.gf-input {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(0, 232, 255, 0.25);
+    color: var(--white);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.gf-input:focus {
+    border-color: var(--neon-cyan);
+    box-shadow: 0 0 8px #00EAF066;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Labels */
+.gf-label {
+    color: var(--lavender);
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+/* Checkbox */
+.gf-checkbox:checked {
+    background-color: var(--neon);
+    border-color: var(--neon);
+    box-shadow: 0 0 6px var(--neon);
+}
+
+/* =======================================================
+   BOTÓN PRINCIPAL NEÓN
+======================================================= */
+.gf-btn-primary {
+    background: linear-gradient(90deg, var(--neon), var(--neon-cyan));
+    border: none;
+    padding: 12px;
+    font-size: 1.1rem;
+    border-radius: 15px;
+    color: #fff;
+    transition: 0.3s;
+    animation: glow 2s infinite alternate;
+}
+
+.gf-btn-primary:hover {
+    filter: drop-shadow(0 0 8px var(--neon));
+    transform: scale(1.03);
+}
+
+/* =======================================================
+   FOOTER
+======================================================= */
+.gf-footer {
+    margin-top: 60px;
+    padding: 30px 0;
+    background: rgba(10, 15, 31, 0.4);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(0, 232, 255, 0.2);
+}
+
+.gf-footer h4 {
+    color: var(--neon-cyan);
+    text-shadow: 0 0 8px var(--neon-cyan);
+}
+
+.gf-footer p {
+    color: var(--lavender);
+    font-size: 0.9rem;
+}
+
+.gf-social-list {
+    margin-top: 10px;
+}
+
+.gf-social {
+    width: 50px;
+    filter: drop-shadow(0 0 6px var(--neon));
+    transition: 0.3s;
+}
+
+.gf-social:hover {
+    transform: scale(1.1);
+}
+
+/* =======================================================
+   ANIMACIONES
+======================================================= */
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 4px var(--neon);
+    }
+    100% {
+        box-shadow: 0 0 16px var(--neon);
+    }
+}

@@ -1,0 +1,101 @@
+/* ================= BODY ================= */
+body.body-neon {
+    background-color: #0b0f1a;
+    color: #00f0ff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    overflow-x: hidden;
+}
+
+/* ================= FONDO GALAXIA ================= */
+.bg-galaxy {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: radial-gradient(ellipse at center, #011627 0%, #0b0f1a 100%);
+    z-index: -1;
+}
+
+/* ================= NAVBAR ================= */
+.neon-navbar {
+    background-color: #011627;
+    border-bottom: 2px solid #00f0ff;
+}
+.neon-subnav {
+    background-color: #011627;
+    border-bottom: 1px solid #00f0ff;
+}
+.navbar .nav-link {
+    color: #00f0ff;
+    transition: 0.3s;
+}
+.navbar .nav-link:hover, .navbar .nav-link.active {
+    text-shadow: 0 0 8px #00f0ff;
+}
+.navbar-brand.neon-text {
+    color: #00f0ff;
+    text-shadow: 0 0 10px #00f0ff;
+    font-weight: bold;
+}
+
+/* ================= CART ================= */
+.cart-container {
+    margin-top: 40px;
+}
+.neon-card {
+    background-color: rgba(1, 22, 39, 0.85);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 20px #00f0ff;
+    margin-bottom: 20px;
+}
+.cart-item {
+    border: 1px solid #00f0ff;
+    border-radius: 10px;
+    padding: 15px;
+    transition: 0.3s;
+}
+.cart-item:hover {
+    box-shadow: 0 0 30px #1effff;
+}
+.neon-img {
+    border: 2px solid #00f0ff;
+    padding: 3px;
+    border-radius: 10px;
+}
+
+/* ================= BOTONES ================= */
+.neon-btn {
+    background-color: #00f0ff;
+    color: #011627;
+    font-weight: bold;
+    border: 1px solid #00f0ff;
+    transition: 0.3s;
+}
+.neon-btn:hover {
+    background-color: transparent;
+    color: #00f0ff;
+    box-shadow: 0 0 20px #00f0ff;
+}
+
+.neon-btn-danger {
+    background-color: #ff005c;
+    color: #fff;
+    border: 1px solid #ff005c;
+}
+.neon-btn-danger:hover {
+    background-color: transparent;
+    color: #ff005c;
+    box-shadow: 0 0 20px #ff005c;
+}
+
+/* ================= TEXTOS ================= */
+.neon-text, .neon-title, .neon-total {
+    color: #00f0ff;
+    text-shadow: 0 0 8px #00f0ff;
+}
+
+/* ================= SEPARADORES ================= */
+.neon-hr {
+    border: 1px solid #00f0ff;
+    box-shadow: 0 0 10px #00f0ff;
+}

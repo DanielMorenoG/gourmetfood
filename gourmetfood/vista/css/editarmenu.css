@@ -1,0 +1,112 @@
+/* Fondo galaxia */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(160deg, #0D1B2A 0%, #0A0F1F 100%);
+    color: #FFFFFF;
+    min-height: 100vh;
+    background-attachment: fixed;
+    animation: slideFade 1s ease forwards;
+}
+
+/* Navbar principal */
+.main-navbar, .secondary-navbar {
+    background: rgba(10,15,31,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 234, 240, 0.2);
+}
+
+/* Logo */
+.logo {
+    width: 150px;
+    border-radius: 12px;
+    filter: drop-shadow(0 0 6px #00A8FF);
+}
+
+/* Card */
+.card-glass {
+    background: rgba(13,27,42,0.12);
+    border: 1px solid rgba(0, 234, 240, 0.2);
+    border-radius: 12px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 12px #00A8FF55, 0 0 24px #00A8FF33;
+    animation: slideFade 0.8s ease forwards;
+}
+
+/* Botones */
+.btn-neon {
+    background: #00A8FF;
+    border: none;
+    border-radius: 10px;
+    color: #0A0F1F;
+    font-weight: 600;
+    box-shadow: 0 0 12px #00A8FF55, 0 0 24px #00A8FF33;
+    transition: all 0.3s ease;
+}
+.btn-neon:hover {
+    filter: drop-shadow(0 0 12px #00EAF0);
+}
+
+/* Inputs y selects */
+input.form-control, textarea.form-control, select.form-control {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0, 234, 240, 0.2);
+    color: #FFFFFF;
+    border-radius: 8px;
+    backdrop-filter: blur(8px);
+    transition: 0.3s;
+}
+input.form-control:focus, textarea.form-control:focus, select.form-control:focus {
+    border-color: #00EAF0;
+    box-shadow: 0 0 8px #00A8FF55;
+    outline: none;
+}
+
+/* Imagen actual */
+.current-img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer-style {
+    background: rgba(13,27,42,0.6);
+    border-top: 2px solid #00EAF0;
+    border-radius: 12px;
+    padding: 30px 15px;
+    color: #FFFFFF;
+    backdrop-filter: blur(8px);
+}
+.footer-col h4 {
+    color: #00EAF0;
+    text-shadow: 0 0 6px #00A8FF;
+}
+.footer-col p, .footer-col ul li {
+    color: #FFFFFF;
+}
+
+/* Redes sociales */
+.social-icons li {
+    display: inline-block;
+    margin: 0 10px;
+}
+.social-icons li img {
+    width: 50px;
+    filter: drop-shadow(0 0 6px #00A8FF);
+}
+
+/* Animaciones */
+@keyframes glow {
+    0% { box-shadow: 0 0 5px #00A8FF; }
+    100% { box-shadow: 0 0 15px #00A8FF; }
+}
+@keyframes slideFade {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes neonBorder {
+    0% { border-color: #00A8FF; }
+    50% { border-color: #00EAF0; }
+    100% { border-color: #00A8FF; }
+}

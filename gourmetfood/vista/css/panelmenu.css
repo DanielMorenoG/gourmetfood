@@ -1,0 +1,102 @@
+/* ================= BODY ================= */
+body.body-neon {
+    background-color: #0b0f1a;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #00f0ff;
+}
+
+/* ================= NAVBARS ================= */
+.main-navbar, .secondary-navbar {
+    background-color: #011627;
+    border-radius: 10px;
+    border: 2px solid #00f0ff;
+}
+
+.navbar .nav-link {
+    color: #00f0ff;
+    transition: 0.3s;
+}
+.navbar .nav-link:hover, .navbar .nav-link.active {
+    text-shadow: 0 0 8px #00f0ff;
+}
+
+/* ================= CARDS ================= */
+.neon-card {
+    background-color: #011627;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #00f0ff;
+}
+
+/* ================= INPUTS ================= */
+.neon-input {
+    background-color: #011627;
+    border: 1px solid #00f0ff;
+    color: #00f0ff;
+}
+.neon-input:focus {
+    border-color: #1effff;
+    box-shadow: 0 0 10px #1effff;
+}
+
+/* ================= BOTONES ================= */
+.btn-neon {
+    background-color: #00f0ff;
+    color: #011627;
+    border: 2px solid #1effff;
+    border-radius: 12px;
+    font-weight: bold;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+.btn-neon:hover {
+    background-color: #011627;
+    color: #00f0ff;
+    box-shadow: 0 0 15px #1effff;
+}
+
+.btn-neon-cancel {
+    background-color: #ff004f;
+    color: #011627;
+    border-radius: 12px;
+    padding: 8px 16px;
+    transition: 0.3s;
+}
+.btn-neon-cancel:hover {
+    background-color: #011627;
+    color: #ff004f;
+    box-shadow: 0 0 15px #ff004f;
+}
+
+/* ================= TABLAS ================= */
+.neon-table th, .neon-table td {
+    border-color: #00f0ff;
+}
+.menu-img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* ================= FOOTER ================= */
+.footer-style.neon-footer {
+    background-color: #011627;
+    color: #00f0ff;
+    border-top: 2px solid #00f0ff;
+    padding: 25px 0;
+}
+.footer-style img {
+    width: 50px;
+    filter: drop-shadow(0 0 5px #00f0ff);
+    transition: 0.3s;
+}
+.footer-style img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 15px #1effff);
+}
+
+/* ================= TEXTO NEON ================= */
+.neon-text {
+    color: #00f0ff;
+    text-shadow: 0 0 8px #00f0ff;
+}

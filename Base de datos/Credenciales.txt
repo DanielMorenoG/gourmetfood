@@ -1,0 +1,10 @@
+Admin:dani@add.com
+contraseña:1234
+
+usuario
+jus@jus.com
+contraseña
+4321
+
+
+nombre de los integrantes:  Daniel Moreno Y Alejandro Ramirez

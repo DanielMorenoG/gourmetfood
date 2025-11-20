@@ -1,0 +1,90 @@
+/* ================= BODY ================= */
+body.body-neon {
+    background-color: #0b0f1a;
+    color: #00f0ff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.main-navbar {
+    background-color: #011627;
+    border-radius: 10px;
+    border: 2px solid #00f0ff;
+}
+.navbar .nav-link {
+    color: #00f0ff;
+    transition: 0.3s;
+}
+.navbar .nav-link:hover, .navbar .nav-link.active {
+    text-shadow: 0 0 8px #00f0ff;
+}
+
+/* ================= CARD ================= */
+.neon-card {
+    background-color: #011627;
+    border-radius: 12px;
+    box-shadow: 0 0 20px #00f0ff;
+    padding: 30px;
+}
+.neon-card:hover {
+    box-shadow: 0 0 30px #00f0ff;
+}
+
+/* ================= INPUTS ================= */
+.neon-input {
+    background-color: #0b0f1a;
+    color: #00f0ff;
+    border: 2px solid #00f0ff;
+    border-radius: 8px;
+}
+.neon-input:focus {
+    border-color: #1effff;
+    box-shadow: 0 0 10px #1effff;
+    outline: none;
+}
+
+/* ================= BOTONES ================= */
+.btn-neon-blue {
+    background-color: #00f0ff;
+    color: #011627;
+    border-radius: 12px;
+    border: 2px solid #1effff;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+.btn-neon-blue:hover {
+    background-color: #011627;
+    color: #00f0ff;
+    box-shadow: 0 0 15px #00f0ff;
+}
+
+/* ================= FOOTER ================= */
+.footer-style.neon-footer {
+    background-color: #011627;
+    color: #00f0ff;
+    border-top: 2px solid #00f0ff;
+    padding: 25px 0;
+}
+.footer-style img {
+    width: 50px;
+    filter: drop-shadow(0 0 5px #00f0ff);
+    transition: 0.3s;
+}
+.footer-style img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 15px #1effff);
+}
+
+/* ================= TEXTO NEON ================= */
+.neon-text {
+    color: #00f0ff;
+    text-shadow: 0 0 8px #00f0ff;
+}
+.neon-link {
+    color: #00f0ff;
+    text-decoration: underline;
+}
+.neon-link:hover {
+    text-shadow: 0 0 8px #1effff;
+}
